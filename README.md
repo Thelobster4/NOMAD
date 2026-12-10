@@ -169,8 +169,7 @@ The user has reported successful manual tests for the Wallet (6/6), Journey (6/6
 
 ## Screenshots to add
 
-Before submitting, add 3–5 real screenshots captured from the running app to `screenshots/` (for example: Discover, Wallet, Journey, Profile and one modal). Do not use mockups as substitutes for screenshots of the working app.
-
+You can find the app's screenchots in  `screenshots/`. 
 ### AI Use
 
 ChatGPT was used as a development assistant to scaffold and refactor React Native screens and reusable components, create local data-storage services using AsyncStorage, and integrate the Frankfurter API for exchange-rate data.
