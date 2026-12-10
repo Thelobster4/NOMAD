@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Nomad",
+    "slug": "nomad-world",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#171513",
+    "android": {
+      "package": "com.nomadtravel.app",
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "ios": {
+      "bundleIdentifier": "com.nomadtravel.app",
+      "supportsTablet": true
+    }
+  }
+}
